@@ -21,13 +21,13 @@
   },
   {
     "pname": "fsharp-analyzers",
-    "version": "0.41.0",
-    "hash": "sha256-hrgX96vZrS4+D8z3naVo0jFlipRhVyxI8R674gar0Ho="
+    "version": "0.43.1",
+    "hash": "sha256-EC/hjqIlXnnuKzluP3oqbZcLQJm/7qkYNrYaWw3snpk="
   },
   {
     "pname": "FSharp.Core",
-    "version": "10.1.401",
-    "hash": "sha256-zx9OafwtE1Gvn6mSOskO1GYIhzCgCGfL4OsbOyxolj4="
+    "version": "11.0.101",
+    "hash": "sha256-bBQ8ak4ATjILoU68RhtWjGDa6w/No+uNjlz6FCdrmqE="
   },
   {
     "pname": "FSharp.Core",
